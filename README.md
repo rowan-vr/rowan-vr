@@ -9,11 +9,11 @@
 
 ## Recent Activity
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#46](https://github.com/rowan-vr/kanji-katanki/pull/46) in [rowan-vr/kanji-katanki](https://github.com/rowan-vr/kanji-katanki)
-2. 💪 Opened PR [#45](https://github.com/rowan-vr/kanji-katanki/pull/45) in [rowan-vr/kanji-katanki](https://github.com/rowan-vr/kanji-katanki)
-3. 🚀 Published release [v0.3.0](https://github.com/rowan-vr/kanji-katanki/releases/tag/v0.3.0) in [rowan-vr/kanji-katanki](https://github.com/rowan-vr/kanji-katanki)
-4. 🎉 Merged PR [#41](https://github.com/rowan-vr/kanji-katanki/pull/41) in [rowan-vr/kanji-katanki](https://github.com/rowan-vr/kanji-katanki)
-5. 💪 Opened PR [#41](https://github.com/rowan-vr/kanji-katanki/pull/41) in [rowan-vr/kanji-katanki](https://github.com/rowan-vr/kanji-katanki)
+1. 💪 Opened PR [#185](https://github.com/rowan-vr/memuki/pull/185) in [rowan-vr/memuki](https://github.com/rowan-vr/memuki)
+2. 💪 Opened PR [#184](https://github.com/rowan-vr/memuki/pull/184) in [rowan-vr/memuki](https://github.com/rowan-vr/memuki)
+3. 💪 Opened PR [#183](https://github.com/rowan-vr/memuki/pull/183) in [rowan-vr/memuki](https://github.com/rowan-vr/memuki)
+4. 💪 Opened PR [#46](https://github.com/rowan-vr/kanji-katanki/pull/46) in [rowan-vr/kanji-katanki](https://github.com/rowan-vr/kanji-katanki)
+5. 💪 Opened PR [#45](https://github.com/rowan-vr/kanji-katanki/pull/45) in [rowan-vr/kanji-katanki](https://github.com/rowan-vr/kanji-katanki)
 <!--END_SECTION:activity-->
 
 ## Statistics
