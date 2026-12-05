@@ -9,11 +9,11 @@
 
 ## Recent Activity
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#271](https://github.com/rowan-vr/memuki/pull/271) in [rowan-vr/memuki](https://github.com/rowan-vr/memuki)
-2. 🔒 Closed issue [#93](https://github.com/rowan-vr/memuki/issues/93) in [rowan-vr/memuki](https://github.com/rowan-vr/memuki)
-3. 🔒 Closed issue [#92](https://github.com/rowan-vr/memuki/issues/92) in [rowan-vr/memuki](https://github.com/rowan-vr/memuki)
-4. 🔒 Closed issue [#91](https://github.com/rowan-vr/memuki/issues/91) in [rowan-vr/memuki](https://github.com/rowan-vr/memuki)
-5. 🎉 Merged PR [#270](https://github.com/rowan-vr/memuki/pull/270) in [rowan-vr/memuki](https://github.com/rowan-vr/memuki)
+1. 💪 Opened PR [#279](https://github.com/rowan-vr/memuki/pull/279) in [rowan-vr/memuki](https://github.com/rowan-vr/memuki)
+2. ℹ️ Unlabeled issue [#278](https://github.com/rowan-vr/memuki/issues/278) in [rowan-vr/memuki](https://github.com/rowan-vr/memuki)
+3. ℹ️ Labeled issue [#278](https://github.com/rowan-vr/memuki/issues/278) in [rowan-vr/memuki](https://github.com/rowan-vr/memuki)
+4. ℹ️ Labeled issue [#278](https://github.com/rowan-vr/memuki/issues/278) in [rowan-vr/memuki](https://github.com/rowan-vr/memuki)
+5. ℹ️ Labeled issue [#278](https://github.com/rowan-vr/memuki/issues/278) in [rowan-vr/memuki](https://github.com/rowan-vr/memuki)
 <!--END_SECTION:activity-->
 
 ## Statistics
